@@ -1,0 +1,58 @@
+name: Build MediaDoctor DMG (macOS Intel)
+
+on:
+  workflow_dispatch:
+    inputs:
+      runner:
+        description: "GitHub runner (Intel is the default; use macos-latest only if the Intel runner is unavailable)"
+        type: choice
+        default: macos-15-intel
+        options:
+          - macos-15-intel
+          - macos-latest
+
+jobs:
+  build:
+    name: Build DMG
+    runs-on: ${{ inputs.runner || 'macos-15-intel' }}
+    timeout-minutes: 45
+    env:
+      CSC_IDENTITY_AUTO_DISCOVERY: "false"   # no code signing certificate
+      npm_config_arch: x64                    # always fetch Intel (x64) binaries, even on an ARM runner
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Check bundled ffmpeg / ffprobe (architecture and minimum macOS)
+        continue-on-error: true
+        run: bash scripts/verify-binaries.sh
+
+      - name: Engine self-test
+        continue-on-error: true
+        run: node scripts/selftest.js
+
+      - name: Build DMG
+        run: npx electron-builder --mac dmg --x64 --publish never
+
+      - name: Show result
+        run: |
+          ls -lh dist
+          APP=$(find dist -maxdepth 3 -name "MediaDoctor.app" | head -1)
+          echo "App bundle: $APP"
+          lipo -info "$APP/Contents/MacOS/MediaDoctor" || true
+
+      - name: Upload DMG
+        uses: actions/upload-artifact@v4
+        with:
+          name: MediaDoctor-macOS-Intel
+          path: dist/*.dmg
+          if-no-files-found: error
