@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' file: data:; media-src 'self' file:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MediaDoctor</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2ecc8f"/><stop offset="1" stop-color="#3aa0ff"/></linearGradient></defs>
+  <symbol id="i-logo" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M7 12h3l1.5-3 2 6 1.5-3H17"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2.2"/><path d="M7 2v20M17 2v20M2 12h20M2 7h5M2 17h5M17 17h5M17 7h5"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></symbol>
+  <symbol id="i-stop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></symbol>
+  <symbol id="i-sort" viewBox="0 0 24 24"><path d="M4 12h13M12 6l6 6-6 6"/></symbol>
+  <symbol id="i-report" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18h.01"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-reveal" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></symbol>
+</svg>
+
+<div id="app">
+  <header class="top">
+    <div class="logo"><svg class="i lg"><use href="#i-logo"/></svg></div>
+    <div class="brand"><b>MediaDoctor</b><span data-i18n="app.tagline"></span></div>
+    <div class="grow"></div>
+    <div class="chip" id="engine-chip" title=""><i class="dot"></i><span id="engine-txt"></span></div>
+    <button class="icon-btn" id="btn-lang" data-i18n-title="tip.lang"><svg class="i"><use href="#i-globe"/></svg></button>
+    <button class="icon-btn" id="btn-theme" data-i18n-title="tip.theme"><svg class="i"><use href="#i-moon"/></svg></button>
+  </header>
+
+  <main>
+    <!-- ================= SETUP ================= -->
+    <section class="view active" id="view-setup">
+      <div class="setup-scroll">
+        <div class="setup-grid">
+          <div class="card wide">
+            <div class="drop" id="dropzone">
+              <div class="big-ic"><svg class="i lg"><use href="#i-folder"/></svg></div>
+              <h2 data-i18n="setup.dropTitle"></h2>
+              <p data-i18n="setup.dropSub"></p>
+              <button class="btn primary" id="btn-pick"><svg class="i"><use href="#i-plus"/></svg><span data-i18n="setup.pick"></span></button>
+              <div class="sources" id="sources"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3><svg class="i"><use href="#i-search"/></svg><span data-i18n="setup.whatTitle"></span></h3>
+            <div class="kinds" id="kinds">
+              <button class="kind-chip on" data-kind="image"><svg class="i"><use href="#i-image"/></svg><b data-i18n="kind.image"></b><small>jpg png gif webp bmp heic</small></button>
+              <button class="kind-chip on" data-kind="audio"><svg class="i"><use href="#i-music"/></svg><b data-i18n="kind.audio"></b><small>mp3 wav flac m4a ogg</small></button>
+              <button class="kind-chip on" data-kind="video"><svg class="i"><use href="#i-film"/></svg><b data-i18n="kind.video"></b><small>mp4 mov mkv avi ts</small></button>
+            </div>
+            <div class="row" style="margin-top:16px"><label class="name" data-i18n="setup.depth"></label></div>
+            <div class="seg" id="seg-depth">
+              <button data-v="quick" data-i18n="depth.quick"></button>
+              <button data-v="standard" data-i18n="depth.standard"></button>
+              <button data-v="deep" data-i18n="depth.deep"></button>
+            </div>
+            <div class="hint" id="depth-desc"></div>
+            <div class="row"><label class="name" data-i18n="setup.tolerance"></label>
+              <select class="field" id="opt-tolerance"><option value="strict" data-i18n="tol.strict"></option><option value="normal" data-i18n="tol.normal"></option><option value="lenient" data-i18n="tol.lenient"></option></select></div>
+            <label class="tgl"><input type="checkbox" id="opt-recursive"><span class="sw"></span><span class="tx"><b data-i18n="opt.recursive"></b><small data-i18n="opt.recursiveHint"></small></span></label>
+          </div>
+
+          <div class="card">
+            <h3><svg class="i"><use href="#i-sort"/></svg><span data-i18n="setup.sortTitle"></span></h3>
+            <div class="row"><label class="name" data-i18n="setup.outDir"></label></div>
+            <div class="pathbox"><div class="field" id="outdir-path"></div><button class="btn sm" id="btn-outdir" data-i18n="setup.choose"></button></div>
+            <div class="row" style="margin-top:14px"><label class="name" data-i18n="setup.mode"></label></div>
+            <div class="seg" id="seg-mode">
+              <button data-v="copy" data-i18n="mode.copy"></button>
+              <button data-v="move" data-i18n="mode.move"></button>
+              <button data-v="link" data-i18n="mode.link"></button>
+              <button data-v="dry" data-i18n="mode.dry"></button>
+            </div>
+            <div class="hint" id="mode-desc"></div>
+            <label class="tgl"><input type="checkbox" id="opt-group"><span class="sw"></span><span class="tx"><b data-i18n="opt.group"></b><small data-i18n="opt.groupHint"></small></span></label>
+            <label class="tgl"><input type="checkbox" id="opt-structure"><span class="sw"></span><span class="tx"><b data-i18n="opt.structure"></b><small data-i18n="opt.structureHint"></small></span></label>
+            <div class="row"><label class="name" data-i18n="opt.warnAs"></label>
+              <select class="field" id="opt-warnas"><option value="warn" data-i18n="warnas.warn"></option><option value="valid" data-i18n="warnas.valid"></option><option value="corrupt" data-i18n="warnas.corrupt"></option></select></div>
+          </div>
+
+          <div class="card wide">
+            <h3><svg class="i"><use href="#i-wrench"/></svg><span data-i18n="setup.extrasTitle"></span></h3>
+            <div class="adv-grid">
+              <div>
+                <label class="tgl"><input type="checkbox" id="opt-autorepair"><span class="sw"></span><span class="tx"><b data-i18n="opt.autoRepair"></b><small data-i18n="opt.autoRepairHint"></small></span></label>
+                <div class="row"><label class="name" data-i18n="opt.repairMode"></label>
+                  <select class="field" id="opt-repairmode"><option value="safe" data-i18n="rmode.safe"></option><option value="balanced" data-i18n="rmode.balanced"></option><option value="max" data-i18n="rmode.max"></option></select></div>
+                <div class="hint" id="rmode-desc" style="min-height:0"></div>
+                <label class="tgl"><input type="checkbox" id="opt-hw"><span class="sw"></span><span class="tx"><b data-i18n="opt.hw"></b><small data-i18n="opt.hwHint"></small></span></label>
+              </div>
+              <div>
+                <label class="tgl"><input type="checkbox" id="opt-dup"><span class="sw"></span><span class="tx"><b data-i18n="opt.dup"></b><small data-i18n="opt.dupHint"></small></span></label>
+                <label class="tgl"><input type="checkbox" id="opt-movedup"><span class="sw"></span><span class="tx"><b data-i18n="opt.moveDup"></b><small data-i18n="opt.moveDupHint"></small></span></label>
+                <label class="tgl"><input type="checkbox" id="opt-fixext"><span class="sw"></span><span class="tx"><b data-i18n="opt.fixExt"></b><small data-i18n="opt.fixExtHint"></small></span></label>
+                <label class="tgl"><input type="checkbox" id="opt-autosort"><span class="sw"></span><span class="tx"><b data-i18n="opt.autoSort"></b><small data-i18n="opt.autoSortHint"></small></span></label>
+              </div>
+            </div>
+          </div>
+
+          <div class="card wide">
+            <details class="adv" id="adv">
+              <summary><svg class="i"><use href="#i-sliders"/></svg><span data-i18n="setup.advTitle"></span><svg class="i sm chev" style="margin-inline-start:auto"><use href="#i-chev"/></svg></summary>
+              <div class="adv-grid">
+                <div>
+                  <div class="row"><label class="name" data-i18n="adv.workers"></label><input type="range" id="opt-workers" min="1" max="16"><b id="workers-val" style="width:24px;text-align:center"></b></div>
+                  <div class="row"><label class="name" data-i18n="adv.timeout"></label>
+                    <select class="field" id="opt-timeout"><option value="1">×1</option><option value="2">×2</option><option value="4">×4</option><option value="8">×8</option></select></div>
+                  <div class="row"><label class="name" data-i18n="adv.exclude"></label><input class="field" id="opt-exclude" style="width:210px;direction:ltr" placeholder="node_modules, .git"></div>
+                </div>
+                <div>
+                  <div class="row"><label class="name" data-i18n="adv.minSize"></label><input class="field" id="opt-min" type="number" min="0" style="width:110px"></div>
+                  <div class="row"><label class="name" data-i18n="adv.maxSize"></label><input class="field" id="opt-max" type="number" min="0" style="width:110px"></div>
+                  <label class="tgl"><input type="checkbox" id="opt-hidden"><span class="sw"></span><span class="tx"><b data-i18n="adv.hidden"></b></span></label>
+                  <label class="tgl"><input type="checkbox" id="opt-sniff"><span class="sw"></span><span class="tx"><b data-i18n="adv.sniff"></b><small data-i18n="adv.sniffHint"></small></span></label>
+                  <label class="tgl"><input type="checkbox" id="opt-mismatch"><span class="sw"></span><span class="tx"><b data-i18n="adv.mismatch"></b></span></label>
+                  <label class="tgl"><input type="checkbox" id="opt-notify"><span class="sw"></span><span class="tx"><b data-i18n="adv.notify"></b></span></label>
+                </div>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+      <div class="startbar">
+        <div class="info" id="start-summary"></div>
+        <button class="btn" id="btn-back-results" style="display:none"><svg class="i"><use href="#i-eye"/></svg><span data-i18n="setup.backResults"></span></button>
+        <button class="btn primary big" id="btn-start"><svg class="i"><use href="#i-play"/></svg><span data-i18n="setup.start"></span></button>
+      </div>
+    </section>
+
+    <!-- ================= SCANNING ================= -->
+    <section class="view" id="view-scan">
+      <div class="scan-wrap"><div class="scan-box">
+        <div class="ring-wrap">
+          <svg viewBox="0 0 120 120"><circle class="ring-bg" cx="60" cy="60" r="52" fill="none" stroke-width="9"/><circle class="ring-fg" id="ring" cx="60" cy="60" r="52" fill="none" stroke-width="9" stroke-dasharray="326.7" stroke-dashoffset="326.7"/></svg>
+          <div class="ring-txt"><b id="ring-pct">0%</b><span id="ring-sub"></span></div>
+        </div>
+        <div class="scan-title" id="scan-title"></div>
+        <div class="scan-sub" id="scan-current"></div>
+        <div class="live-stats" id="live-stats">
+          <div class="ls ok"><b id="sc-ok">0</b><span data-i18n="cat.ok"></span></div>
+          <div class="ls warn"><b id="sc-warn">0</b><span data-i18n="cat.warn"></span></div>
+          <div class="ls bad"><b id="sc-corrupt">0</b><span data-i18n="cat.corrupt"></span></div>
+          <div class="ls"><b id="sc-skip">0</b><span data-i18n="cat.skip"></span></div>
+        </div>
+        <div class="meta-row"><span><span data-i18n="scan.speed"></span>: <b id="scan-rate">–</b></span><span><span data-i18n="scan.eta"></span>: <b id="scan-eta">–</b></span><span><span data-i18n="scan.elapsed"></span>: <b id="scan-elapsed">0:00</b></span></div>
+        <div class="feed" id="scan-feed"></div>
+        <div style="display:flex;gap:10px">
+          <button class="btn" id="btn-pause"><svg class="i"><use href="#i-pause"/></svg><span data-i18n="scan.pause"></span></button>
+          <button class="btn danger" id="btn-cancel"><svg class="i"><use href="#i-stop"/></svg><span data-i18n="scan.cancel"></span></button>
+        </div>
+      </div></div>
+    </section>
+
+    <!-- ================= RESULTS ================= -->
+    <section class="view" id="view-results">
+      <div class="stat-cards" id="stat-cards"></div>
+      <div class="toolbar">
+        <div class="search"><svg class="i sm"><use href="#i-search"/></svg><input class="field" id="search" data-i18n-ph="res.search"></div>
+        <div class="kfilter" id="kfilter">
+          <button data-k="all" class="on" data-i18n="res.allKinds"></button>
+          <button data-k="image"><svg class="i sm"><use href="#i-image"/></svg><span data-i18n="kind.image"></span></button>
+          <button data-k="audio"><svg class="i sm"><use href="#i-music"/></svg><span data-i18n="kind.audio"></span></button>
+          <button data-k="video"><svg class="i sm"><use href="#i-film"/></svg><span data-i18n="kind.video"></span></button>
+        </div>
+        <select class="field" id="sort-select">
+          <option value="status" data-i18n="sort.status"></option><option value="name" data-i18n="sort.name"></option><option value="size" data-i18n="sort.size"></option><option value="kind" data-i18n="sort.kind"></option><option value="path" data-i18n="sort.path"></option><option value="scan" data-i18n="sort.scan"></option>
+        </select>
+        <div class="grow" style="flex:1"></div>
+        <span class="selinfo" id="count-info"></span>
+      </div>
+      <div class="split">
+        <div class="listbox">
+          <div class="lhead"><input type="checkbox" class="cb" id="chk-all"><span></span><span class="s" data-sort="name" data-i18n="col.name"></span><span class="s" data-sort="kind" data-i18n="col.type"></span><span class="s" data-sort="size" data-i18n="col.size"></span><span class="s" data-sort="status" data-i18n="col.status"></span><span data-i18n="col.details"></span></div>
+          <div id="list"><div id="rows"></div><div class="empty-list hidden" id="empty-list"><svg class="i lg" style="margin:0 auto"><use href="#i-search"/></svg><span data-i18n="res.empty"></span></div></div>
+        </div>
+        <aside class="detail" id="detail"></aside>
+      </div>
+      <div class="actionbar">
+        <button class="btn primary" id="btn-sort"><svg class="i"><use href="#i-sort"/></svg><span data-i18n="act.sort"></span></button>
+        <button class="btn" id="btn-repair-all"><svg class="i"><use href="#i-wrench"/></svg><span id="lbl-repair-all"></span></button>
+        <button class="btn" id="btn-repair-sel" disabled><svg class="i"><use href="#i-wrench"/></svg><span id="lbl-repair-sel"></span></button>
+        <button class="btn" id="btn-report"><svg class="i"><use href="#i-report"/></svg><span data-i18n="act.report"></span><svg class="i sm"><use href="#i-chev"/></svg></button>
+        <button class="btn" id="btn-undo"><svg class="i"><use href="#i-undo"/></svg><span data-i18n="act.undo"></span></button>
+        <button class="btn" id="btn-openout"><svg class="i"><use href="#i-folder"/></svg><span data-i18n="act.openOut"></span></button>
+        <span class="sp"></span>
+        <span class="selinfo" id="sel-info"></span>
+        <button class="btn" id="btn-newscan"><svg class="i"><use href="#i-refresh"/></svg><span data-i18n="act.newScan"></span></button>
+      </div>
+    </section>
+  </main>
+</div>
+<div id="toasts"></div>
+<div id="modal-root"></div>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

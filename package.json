@@ -1,0 +1,57 @@
+{
+  "name": "mediadoctor",
+  "productName": "MediaDoctor",
+  "version": "1.0.0",
+  "description": "Scan images, audio and video for corruption, sort them into valid/corrupt folders and repair what can be repaired.",
+  "main": "main.js",
+  "author": "MediaDoctor",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --mac dmg --x64 --publish never",
+    "selftest": "node scripts/selftest.js"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0"
+  },
+  "devDependencies": {
+    "electron": "28.3.3",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.mediadoctor.app",
+    "productName": "MediaDoctor",
+    "asar": false,
+    "artifactName": "MediaDoctor-${version}-macOS-Intel.${ext}",
+    "directories": { "output": "dist", "buildResources": "build" },
+    "files": [
+      "**/*",
+      "!test/**",
+      "!scripts/**",
+      "!.github/**",
+      "!dist/**",
+      "!*.md",
+      "!node_modules/ffprobe-static/bin/linux/**",
+      "!node_modules/ffprobe-static/bin/win32/**",
+      "!node_modules/ffprobe-static/bin/darwin/arm64/**"
+    ],
+    "mac": {
+      "target": [{ "target": "dmg", "arch": ["x64"] }],
+      "category": "public.app-category.utilities",
+      "icon": "build/icon.png",
+      "identity": null,
+      "hardenedRuntime": false,
+      "minimumSystemVersion": "10.15.0"
+    },
+    "dmg": {
+      "title": "MediaDoctor ${version}",
+      "window": { "width": 540, "height": 380 },
+      "contents": [
+        { "x": 140, "y": 180, "type": "file" },
+        { "x": 400, "y": 180, "type": "link", "path": "/Applications" }
+      ]
+    }
+  }
+}
